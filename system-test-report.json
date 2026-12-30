@@ -1,0 +1,54 @@
+{
+  "passed": 12,
+  "total": 12,
+  "checks": [
+    {
+      "name": "dashboard serves",
+      "ok": true
+    },
+    {
+      "name": "health lists faults",
+      "ok": true
+    },
+    {
+      "name": "demo catches 3 injected faults",
+      "ok": true
+    },
+    {
+      "name": "demo faithful port zero regressions",
+      "ok": true
+    },
+    {
+      "name": "demo faulty port regressions found",
+      "ok": true
+    },
+    {
+      "name": "coverage reports untested branches",
+      "ok": true
+    },
+    {
+      "name": "coverage rate sane",
+      "ok": true
+    },
+    {
+      "name": "risk report blocks faulty port",
+      "ok": true
+    },
+    {
+      "name": "faithful replay zero regressions",
+      "ok": true
+    },
+    {
+      "name": "capture endpoint",
+      "ok": true
+    },
+    {
+      "name": "minimise endpoint shrinks",
+      "ok": true
+    },
+    {
+      "name": "404 on unknown",
+      "ok": true
+    }
+  ]
+}

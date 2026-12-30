@@ -1,0 +1,2465 @@
+{
+  "n_per_seed": 10000,
+  "seeds": [
+    42,
+    1337
+  ],
+  "per_seed": [
+    {
+      "seed": 42,
+      "n": 10000,
+      "coverage": {
+        "covered": [
+          "quote.code_empty_default",
+          "quote.code_null_fault",
+          "quote.code_present",
+          "quote.currency_foreign",
+          "quote.cutoff_after",
+          "quote.cutoff_before",
+          "quote.date_ambiguous",
+          "quote.date_unambiguous",
+          "quote.half_cent",
+          "quote.qty_bulk",
+          "quote.qty_negative_fault",
+          "quote.qty_zero",
+          "quote.tier_gold",
+          "quote.tier_silver",
+          "quote.tier_standard",
+          "quote.tier_unknown",
+          "sync.duplicate_last_wins",
+          "sync.failed_events",
+          "sync.no_retries",
+          "sync.retries",
+          "sync.tie_timestamps"
+        ],
+        "untested": [
+          "quote.currency_xxx_fault",
+          "quote.leap_day",
+          "sync.empty_batch"
+        ],
+        "covered_count": 21,
+        "total": 24,
+        "rate": 0.875
+      },
+      "faithful_false_regressions": 0,
+      "faithful_labels": {
+        "intended": 7044,
+        "equivalent": 976,
+        "nondeterminism": 1980
+      },
+      "faulty_labels": {
+        "regression": 8723,
+        "nondeterminism": 360,
+        "equivalent": 468,
+        "intended": 449
+      },
+      "classification_accuracy": 0.999,
+      "classification_correct": 9990,
+      "per_fault_detected_regressions": {
+        "rounding_half_up": 1190,
+        "tz_cutoff_utc": 859,
+        "retry_fifo": 81,
+        "null_empty_swap": 2800,
+        "culture_us_date": 4848,
+        "decimal_round_at_end": 3694,
+        "dedupe_first_wins": 2110
+      },
+      "faults_detected": 7,
+      "minimised_sample": [
+        {
+          "original": {
+            "op": "quote",
+            "amount": "141.315",
+            "qty": 3,
+            "tier": "silver",
+            "code": "STD",
+            "date": "15/10/2026",
+            "submitted_utc_hour": 16,
+            "currency": "GBP"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 7
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "259.775",
+            "qty": 0,
+            "tier": " Silver ",
+            "code": "PROMO",
+            "date": "26/04/2026",
+            "submitted_utc_hour": 16,
+            "currency": "EUR"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 6
+        },
+        {
+          "original": {
+            "op": "sync_batch",
+            "events": [
+              {
+                "device": "dev-0",
+                "seq": 13,
+                "ts": 200,
+                "status": "ok"
+              },
+              {
+                "device": "dev-0",
+                "seq": 3,
+                "ts": 300,
+                "status": "ok"
+              }
+            ]
+          },
+          "minimised": {
+            "op": "sync_batch",
+            "events": [
+              {
+                "device": "dev-0",
+                "seq": 13,
+                "ts": 200,
+                "status": "ok"
+              },
+              {
+                "device": "dev-0",
+                "seq": 3,
+                "ts": 300,
+                "status": "ok"
+              }
+            ]
+          },
+          "steps": 0
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "177.775",
+            "qty": 5,
+            "tier": "gold",
+            "code": null,
+            "date": "07/02/2026",
+            "submitted_utc_hour": 17,
+            "currency": "EUR"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": null,
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 6
+        },
+        {
+          "original": {
+            "op": "sync_batch",
+            "events": [
+              {
+                "device": "dev-1",
+                "seq": 15,
+                "ts": 100,
+                "status": "failed"
+              },
+              {
+                "device": "dev-2",
+                "seq": 6,
+                "ts": 100,
+                "status": "failed"
+              },
+              {
+                "device": "dev-4",
+                "seq": 10,
+                "ts": 100,
+                "status": "ok"
+              },
+              {
+                "device": "dev-4",
+                "seq": 5,
+                "ts": 100,
+                "status": "failed"
+              },
+              {
+                "device": "dev-0",
+                "seq": 13,
+                "ts": 200,
+                "status": "ok"
+              },
+              {
+                "device": "dev-0",
+                "seq": 6,
+                "ts": 100,
+                "status": "failed"
+              },
+              {
+                "device": "dev-1",
+                "seq": 4,
+                "ts": 100,
+                "status": "ok"
+              },
+              {
+                "device": "dev-3",
+                "seq": 9,
+                "ts": 100,
+                "status": "ok"
+              },
+              {
+                "device": "dev-2",
+                "seq": 11,
+                "ts": 400,
+                "status": "ok"
+              }
+            ]
+          },
+          "minimised": {
+            "op": "sync_batch",
+            "events": [
+              {
+                "device": "dev-0",
+                "seq": 13,
+                "ts": 200,
+                "status": "ok"
+              },
+              {
+                "device": "dev-0",
+                "seq": 6,
+                "ts": 100,
+                "status": "failed"
+              }
+            ]
+          },
+          "steps": 7
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "235.146",
+            "qty": 5,
+            "tier": "silver",
+            "code": "PROMO",
+            "date": "21/12/2026",
+            "submitted_utc_hour": 17,
+            "currency": "USD"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 7
+        },
+        {
+          "original": {
+            "op": "sync_batch",
+            "events": [
+              {
+                "device": "dev-2",
+                "seq": 2,
+                "ts": 300,
+                "status": "ok"
+              },
+              {
+                "device": "dev-1",
+                "seq": 2,
+                "ts": 100,
+                "status": "ok"
+              },
+              {
+                "device": "dev-1",
+                "seq": 12,
+                "ts": 400,
+                "status": "failed"
+              },
+              {
+                "device": "dev-3",
+                "seq": 8,
+                "ts": 200,
+                "status": "failed"
+              },
+              {
+                "device": "dev-0",
+                "seq": 6,
+                "ts": 100,
+                "status": "ok"
+              }
+            ]
+          },
+          "minimised": {
+            "op": "sync_batch",
+            "events": [
+              {
+                "device": "dev-1",
+                "seq": 12,
+                "ts": 400,
+                "status": "failed"
+              },
+              {
+                "device": "dev-3",
+                "seq": 8,
+                "ts": 200,
+                "status": "failed"
+              }
+            ]
+          },
+          "steps": 3
+        },
+        {
+          "original": {
+            "op": "sync_batch",
+            "events": [
+              {
+                "device": "dev-2",
+                "seq": 5,
+                "ts": 100,
+                "status": "ok"
+              },
+              {
+                "device": "dev-0",
+                "seq": 2,
+                "ts": 200,
+                "status": "ok"
+              },
+              {
+                "device": "dev-1",
+                "seq": 9,
+                "ts": 100,
+                "status": "failed"
+              },
+              {
+                "device": "dev-0",
+                "seq": 10,
+                "ts": 400,
+                "status": "failed"
+              }
+            ]
+          },
+          "minimised": {
+            "op": "sync_batch",
+            "events": [
+              {
+                "device": "dev-1",
+                "seq": 9,
+                "ts": 100,
+                "status": "failed"
+              },
+              {
+                "device": "dev-0",
+                "seq": 10,
+                "ts": 400,
+                "status": "failed"
+              }
+            ]
+          },
+          "steps": 2
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "58.951",
+            "qty": 10,
+            "tier": "standard",
+            "code": "PROMO",
+            "date": "10/02/2026",
+            "submitted_utc_hour": 9,
+            "currency": "USD"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 8
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "302.225",
+            "qty": 0,
+            "tier": "gold",
+            "code": "STD",
+            "date": "01/06/2026",
+            "submitted_utc_hour": 9,
+            "currency": "GBP"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 7
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "277.135",
+            "qty": -1,
+            "tier": " Silver ",
+            "code": null,
+            "date": "08/07/2026",
+            "submitted_utc_hour": 12,
+            "currency": "GBP"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": null,
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 6
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "217.525",
+            "qty": 101,
+            "tier": "platinum",
+            "code": "STD",
+            "date": "16/01/2026",
+            "submitted_utc_hour": 16,
+            "currency": "EUR"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 7
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "237.315",
+            "qty": 1,
+            "tier": "GOLD",
+            "code": "VIP",
+            "date": "11/09/2026",
+            "submitted_utc_hour": 9,
+            "currency": "GBP"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 8
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "233.292",
+            "qty": 50,
+            "tier": "platinum",
+            "code": "VIP",
+            "date": "28/03/2026",
+            "submitted_utc_hour": 12,
+            "currency": "EUR"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 7
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "377.695",
+            "qty": 0,
+            "tier": "platinum",
+            "code": "",
+            "date": "10/08/2026",
+            "submitted_utc_hour": 17,
+            "currency": "GBP"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 5
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "436.190",
+            "qty": 1,
+            "tier": " Silver ",
+            "code": "STD",
+            "date": "20/07/2026",
+            "submitted_utc_hour": 9,
+            "currency": "GBP"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 7
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "344.825",
+            "qty": 5,
+            "tier": "GOLD",
+            "code": "",
+            "date": "15/01/2026",
+            "submitted_utc_hour": 16,
+            "currency": "GBP"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 6
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "136.165",
+            "qty": 10,
+            "tier": "gold",
+            "code": "PROMO",
+            "date": "03/08/2026",
+            "submitted_utc_hour": 17,
+            "currency": "EUR"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 8
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "335.541",
+            "qty": 0,
+            "tier": "platinum",
+            "code": "VIP",
+            "date": "11/02/2026",
+            "submitted_utc_hour": 12,
+            "currency": "EUR"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 7
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "284.195",
+            "qty": 5,
+            "tier": "standard",
+            "code": "VIP",
+            "date": "06/04/2026",
+            "submitted_utc_hour": 18,
+            "currency": "EUR"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 8
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "465.065",
+            "qty": 1,
+            "tier": "platinum",
+            "code": null,
+            "date": "14/01/2026",
+            "submitted_utc_hour": 15,
+            "currency": "GBP"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": null,
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 6
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "380.565",
+            "qty": 200,
+            "tier": "platinum",
+            "code": null,
+            "date": "02/02/2026",
+            "submitted_utc_hour": 18,
+            "currency": "GBP"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": null,
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 6
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "299.565",
+            "qty": 2,
+            "tier": "GOLD",
+            "code": "PROMO",
+            "date": "06/01/2026",
+            "submitted_utc_hour": 15,
+            "currency": "GBP"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 8
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "182.798",
+            "qty": 200,
+            "tier": "GOLD",
+            "code": "VIP",
+            "date": "20/03/2026",
+            "submitted_utc_hour": 12,
+            "currency": "USD"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 7
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "171.801",
+            "qty": 50,
+            "tier": "platinum",
+            "code": "PROMO",
+            "date": "12/02/2026",
+            "submitted_utc_hour": 16,
+            "currency": "GBP"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 8
+        }
+      ],
+      "verdict_faulty": "BLOCKED: regressions present"
+    },
+    {
+      "seed": 1337,
+      "n": 10000,
+      "coverage": {
+        "covered": [
+          "quote.code_empty_default",
+          "quote.code_null_fault",
+          "quote.code_present",
+          "quote.currency_foreign",
+          "quote.cutoff_after",
+          "quote.cutoff_before",
+          "quote.date_ambiguous",
+          "quote.date_unambiguous",
+          "quote.half_cent",
+          "quote.qty_bulk",
+          "quote.qty_negative_fault",
+          "quote.qty_zero",
+          "quote.tier_gold",
+          "quote.tier_silver",
+          "quote.tier_standard",
+          "quote.tier_unknown",
+          "sync.duplicate_last_wins",
+          "sync.failed_events",
+          "sync.no_retries",
+          "sync.retries",
+          "sync.tie_timestamps"
+        ],
+        "untested": [
+          "quote.currency_xxx_fault",
+          "quote.leap_day",
+          "sync.empty_batch"
+        ],
+        "covered_count": 21,
+        "total": 24,
+        "rate": 0.875
+      },
+      "faithful_false_regressions": 0,
+      "faithful_labels": {
+        "intended": 6995,
+        "nondeterminism": 1993,
+        "equivalent": 1012
+      },
+      "faulty_labels": {
+        "intended": 453,
+        "nondeterminism": 388,
+        "regression": 8679,
+        "equivalent": 480
+      },
+      "classification_accuracy": 0.9982,
+      "classification_correct": 9982,
+      "per_fault_detected_regressions": {
+        "rounding_half_up": 1117,
+        "tz_cutoff_utc": 816,
+        "retry_fifo": 114,
+        "null_empty_swap": 2716,
+        "culture_us_date": 4775,
+        "decimal_round_at_end": 3519,
+        "dedupe_first_wins": 2101
+      },
+      "faults_detected": 7,
+      "minimised_sample": [
+        {
+          "original": {
+            "op": "quote",
+            "amount": "160.679",
+            "qty": 0,
+            "tier": "standard",
+            "code": "VIP",
+            "date": "04/03/2026",
+            "submitted_utc_hour": 15,
+            "currency": "USD"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 7
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "281.068",
+            "qty": 200,
+            "tier": " Silver ",
+            "code": "VIP",
+            "date": "15/07/2026",
+            "submitted_utc_hour": 18,
+            "currency": "GBP"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 7
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "101.107",
+            "qty": 5,
+            "tier": "silver",
+            "code": null,
+            "date": "23/01/2026",
+            "submitted_utc_hour": 17,
+            "currency": "EUR"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": null,
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 6
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "282.046",
+            "qty": 200,
+            "tier": "platinum",
+            "code": "",
+            "date": "19/10/2026",
+            "submitted_utc_hour": 12,
+            "currency": "GBP"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 6
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "374.955",
+            "qty": 10,
+            "tier": "platinum",
+            "code": "VIP",
+            "date": "21/05/2026",
+            "submitted_utc_hour": 9,
+            "currency": "GBP"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 7
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "465.953",
+            "qty": 0,
+            "tier": "GOLD",
+            "code": "",
+            "date": "17/01/2026",
+            "submitted_utc_hour": 18,
+            "currency": "USD"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 5
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "365.425",
+            "qty": 50,
+            "tier": " Silver ",
+            "code": "PROMO",
+            "date": "26/03/2026",
+            "submitted_utc_hour": 18,
+            "currency": "USD"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 7
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "21.030",
+            "qty": 200,
+            "tier": " Silver ",
+            "code": "PROMO",
+            "date": "22/09/2026",
+            "submitted_utc_hour": 15,
+            "currency": "USD"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 7
+        },
+        {
+          "original": {
+            "op": "sync_batch",
+            "events": [
+              {
+                "device": "dev-1",
+                "seq": 7,
+                "ts": 100,
+                "status": "failed"
+              },
+              {
+                "device": "dev-0",
+                "seq": 5,
+                "ts": 300,
+                "status": "failed"
+              }
+            ]
+          },
+          "minimised": {
+            "op": "sync_batch",
+            "events": [
+              {
+                "device": "dev-1",
+                "seq": 7,
+                "ts": 100,
+                "status": "failed"
+              },
+              {
+                "device": "dev-0",
+                "seq": 5,
+                "ts": 300,
+                "status": "failed"
+              }
+            ]
+          },
+          "steps": 0
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "236.710",
+            "qty": 0,
+            "tier": "standard",
+            "code": "STD",
+            "date": "21/08/2026",
+            "submitted_utc_hour": 17,
+            "currency": "USD"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 6
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "27.625",
+            "qty": 3,
+            "tier": "standard",
+            "code": "VIP",
+            "date": "05/10/2026",
+            "submitted_utc_hour": 9,
+            "currency": "GBP"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 8
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "330.044",
+            "qty": 200,
+            "tier": "GOLD",
+            "code": "",
+            "date": "03/08/2026",
+            "submitted_utc_hour": 9,
+            "currency": "USD"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 6
+        },
+        {
+          "original": {
+            "op": "sync_batch",
+            "events": [
+              {
+                "device": "dev-3",
+                "seq": 10,
+                "ts": 200,
+                "status": "ok"
+              },
+              {
+                "device": "dev-5",
+                "seq": 4,
+                "ts": 100,
+                "status": "ok"
+              },
+              {
+                "device": "dev-3",
+                "seq": 6,
+                "ts": 100,
+                "status": "ok"
+              },
+              {
+                "device": "dev-1",
+                "seq": 8,
+                "ts": 300,
+                "status": "failed"
+              },
+              {
+                "device": "dev-5",
+                "seq": 16,
+                "ts": 200,
+                "status": "failed"
+              },
+              {
+                "device": "dev-4",
+                "seq": 3,
+                "ts": 100,
+                "status": "ok"
+              },
+              {
+                "device": "dev-0",
+                "seq": 1,
+                "ts": 100,
+                "status": "ok"
+              },
+              {
+                "device": "dev-0",
+                "seq": 13,
+                "ts": 400,
+                "status": "ok"
+              },
+              {
+                "device": "dev-2",
+                "seq": 5,
+                "ts": 200,
+                "status": "ok"
+              },
+              {
+                "device": "dev-4",
+                "seq": 18,
+                "ts": 400,
+                "status": "failed"
+              }
+            ]
+          },
+          "minimised": {
+            "op": "sync_batch",
+            "events": [
+              {
+                "device": "dev-0",
+                "seq": 1,
+                "ts": 100,
+                "status": "ok"
+              },
+              {
+                "device": "dev-0",
+                "seq": 13,
+                "ts": 400,
+                "status": "ok"
+              }
+            ]
+          },
+          "steps": 8
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "348.934",
+            "qty": 3,
+            "tier": "gold",
+            "code": "VIP",
+            "date": "02/11/2026",
+            "submitted_utc_hour": 16,
+            "currency": "EUR"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 8
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "80.706",
+            "qty": 0,
+            "tier": "GOLD",
+            "code": "",
+            "date": "01/11/2026",
+            "submitted_utc_hour": 15,
+            "currency": "GBP"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 5
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "89.015",
+            "qty": 101,
+            "tier": "platinum",
+            "code": "PROMO",
+            "date": "07/04/2026",
+            "submitted_utc_hour": 9,
+            "currency": "GBP"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 8
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "431.082",
+            "qty": 3,
+            "tier": " Silver ",
+            "code": "PROMO",
+            "date": "07/09/2026",
+            "submitted_utc_hour": 17,
+            "currency": "EUR"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 8
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "165.288",
+            "qty": 0,
+            "tier": "platinum",
+            "code": null,
+            "date": "06/01/2026",
+            "submitted_utc_hour": 15,
+            "currency": "EUR"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": null,
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 5
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "288.523",
+            "qty": 3,
+            "tier": "gold",
+            "code": null,
+            "date": "24/12/2026",
+            "submitted_utc_hour": 15,
+            "currency": "GBP"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": null,
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 6
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "411.795",
+            "qty": 50,
+            "tier": "silver",
+            "code": "PROMO",
+            "date": "05/07/2026",
+            "submitted_utc_hour": 16,
+            "currency": "EUR"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 8
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "84.844",
+            "qty": -1,
+            "tier": "GOLD",
+            "code": "",
+            "date": "15/11/2026",
+            "submitted_utc_hour": 15,
+            "currency": "USD"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 6
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "391.209",
+            "qty": 2,
+            "tier": "platinum",
+            "code": "PROMO",
+            "date": "11/01/2026",
+            "submitted_utc_hour": 9,
+            "currency": "GBP"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 8
+        },
+        {
+          "original": {
+            "op": "sync_batch",
+            "events": [
+              {
+                "device": "dev-0",
+                "seq": 5,
+                "ts": 100,
+                "status": "failed"
+              },
+              {
+                "device": "dev-0",
+                "seq": 18,
+                "ts": 200,
+                "status": "failed"
+              }
+            ]
+          },
+          "minimised": {
+            "op": "sync_batch",
+            "events": [
+              {
+                "device": "dev-0",
+                "seq": 5,
+                "ts": 100,
+                "status": "failed"
+              },
+              {
+                "device": "dev-0",
+                "seq": 18,
+                "ts": 200,
+                "status": "failed"
+              }
+            ]
+          },
+          "steps": 0
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "367.852",
+            "qty": 10,
+            "tier": "platinum",
+            "code": "PROMO",
+            "date": "14/12/2026",
+            "submitted_utc_hour": 12,
+            "currency": "GBP"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": "",
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 7
+        },
+        {
+          "original": {
+            "op": "quote",
+            "amount": "166.375",
+            "qty": 0,
+            "tier": "standard",
+            "code": null,
+            "date": "12/02/2026",
+            "submitted_utc_hour": 18,
+            "currency": "EUR"
+          },
+          "minimised": {
+            "op": "quote",
+            "amount": "",
+            "qty": 0,
+            "tier": "",
+            "code": null,
+            "date": "",
+            "submitted_utc_hour": 0,
+            "currency": ""
+          },
+          "steps": 5
+        }
+      ],
+      "verdict_faulty": "BLOCKED: regressions present"
+    }
+  ],
+  "harvested_failures": [
+    {
+      "seed": 42,
+      "req": {
+        "op": "sync_batch",
+        "events": [
+          {
+            "device": "dev-2",
+            "seq": 9,
+            "ts": 100,
+            "status": "ok"
+          },
+          {
+            "device": "dev-0",
+            "seq": 2,
+            "ts": 200,
+            "status": "ok"
+          },
+          {
+            "device": "dev-1",
+            "seq": 7,
+            "ts": 300,
+            "status": "failed"
+          },
+          {
+            "device": "dev-3",
+            "seq": 2,
+            "ts": 300,
+            "status": "ok"
+          }
+        ]
+      },
+      "classifier": "nondeterminism",
+      "truth": "regression"
+    },
+    {
+      "seed": 42,
+      "req": {
+        "op": "sync_batch",
+        "events": [
+          {
+            "device": "dev-2",
+            "seq": 1,
+            "ts": 200,
+            "status": "ok"
+          },
+          {
+            "device": "dev-0",
+            "seq": 6,
+            "ts": 300,
+            "status": "ok"
+          },
+          {
+            "device": "dev-1",
+            "seq": 6,
+            "ts": 100,
+            "status": "ok"
+          },
+          {
+            "device": "dev-3",
+            "seq": 8,
+            "ts": 200,
+            "status": "ok"
+          }
+        ]
+      },
+      "classifier": "nondeterminism",
+      "truth": "regression"
+    },
+    {
+      "seed": 42,
+      "req": {
+        "op": "sync_batch",
+        "events": [
+          {
+            "device": "dev-0",
+            "seq": 2,
+            "ts": 300,
+            "status": "failed"
+          },
+          {
+            "device": "dev-1",
+            "seq": 1,
+            "ts": 100,
+            "status": "failed"
+          },
+          {
+            "device": "dev-3",
+            "seq": 1,
+            "ts": 200,
+            "status": "ok"
+          },
+          {
+            "device": "dev-2",
+            "seq": 3,
+            "ts": 200,
+            "status": "failed"
+          }
+        ]
+      },
+      "classifier": "nondeterminism",
+      "truth": "regression"
+    },
+    {
+      "seed": 42,
+      "req": {
+        "op": "sync_batch",
+        "events": [
+          {
+            "device": "dev-2",
+            "seq": 9,
+            "ts": 200,
+            "status": "ok"
+          },
+          {
+            "device": "dev-3",
+            "seq": 1,
+            "ts": 100,
+            "status": "ok"
+          },
+          {
+            "device": "dev-0",
+            "seq": 4,
+            "ts": 100,
+            "status": "ok"
+          },
+          {
+            "device": "dev-1",
+            "seq": 1,
+            "ts": 300,
+            "status": "failed"
+          }
+        ]
+      },
+      "classifier": "nondeterminism",
+      "truth": "regression"
+    },
+    {
+      "seed": 42,
+      "req": {
+        "op": "sync_batch",
+        "events": [
+          {
+            "device": "dev-0",
+            "seq": 9,
+            "ts": 100,
+            "status": "ok"
+          },
+          {
+            "device": "dev-3",
+            "seq": 2,
+            "ts": 100,
+            "status": "failed"
+          },
+          {
+            "device": "dev-1",
+            "seq": 5,
+            "ts": 300,
+            "status": "ok"
+          },
+          {
+            "device": "dev-2",
+            "seq": 6,
+            "ts": 200,
+            "status": "ok"
+          }
+        ]
+      },
+      "classifier": "nondeterminism",
+      "truth": "regression"
+    },
+    {
+      "seed": 42,
+      "req": {
+        "op": "sync_batch",
+        "events": [
+          {
+            "device": "dev-0",
+            "seq": 4,
+            "ts": 200,
+            "status": "ok"
+          },
+          {
+            "device": "dev-2",
+            "seq": 5,
+            "ts": 100,
+            "status": "ok"
+          },
+          {
+            "device": "dev-3",
+            "seq": 2,
+            "ts": 100,
+            "status": "ok"
+          },
+          {
+            "device": "dev-1",
+            "seq": 3,
+            "ts": 300,
+            "status": "ok"
+          }
+        ]
+      },
+      "classifier": "nondeterminism",
+      "truth": "regression"
+    },
+    {
+      "seed": 42,
+      "req": {
+        "op": "sync_batch",
+        "events": [
+          {
+            "device": "dev-1",
+            "seq": 7,
+            "ts": 300,
+            "status": "ok"
+          },
+          {
+            "device": "dev-2",
+            "seq": 2,
+            "ts": 200,
+            "status": "ok"
+          },
+          {
+            "device": "dev-0",
+            "seq": 3,
+            "ts": 100,
+            "status": "ok"
+          },
+          {
+            "device": "dev-3",
+            "seq": 5,
+            "ts": 100,
+            "status": "ok"
+          }
+        ]
+      },
+      "classifier": "nondeterminism",
+      "truth": "regression"
+    },
+    {
+      "seed": 42,
+      "req": {
+        "op": "sync_batch",
+        "events": [
+          {
+            "device": "dev-2",
+            "seq": 1,
+            "ts": 200,
+            "status": "ok"
+          },
+          {
+            "device": "dev-3",
+            "seq": 4,
+            "ts": 300,
+            "status": "ok"
+          },
+          {
+            "device": "dev-1",
+            "seq": 7,
+            "ts": 100,
+            "status": "ok"
+          },
+          {
+            "device": "dev-0",
+            "seq": 1,
+            "ts": 300,
+            "status": "ok"
+          }
+        ]
+      },
+      "classifier": "nondeterminism",
+      "truth": "regression"
+    },
+    {
+      "seed": 42,
+      "req": {
+        "op": "sync_batch",
+        "events": [
+          {
+            "device": "dev-2",
+            "seq": 7,
+            "ts": 300,
+            "status": "ok"
+          },
+          {
+            "device": "dev-1",
+            "seq": 8,
+            "ts": 200,
+            "status": "failed"
+          },
+          {
+            "device": "dev-0",
+            "seq": 4,
+            "ts": 100,
+            "status": "ok"
+          },
+          {
+            "device": "dev-3",
+            "seq": 6,
+            "ts": 100,
+            "status": "ok"
+          }
+        ]
+      },
+      "classifier": "nondeterminism",
+      "truth": "regression"
+    },
+    {
+      "seed": 42,
+      "req": {
+        "op": "sync_batch",
+        "events": [
+          {
+            "device": "dev-1",
+            "seq": 7,
+            "ts": 100,
+            "status": "ok"
+          },
+          {
+            "device": "dev-2",
+            "seq": 6,
+            "ts": 200,
+            "status": "failed"
+          },
+          {
+            "device": "dev-0",
+            "seq": 9,
+            "ts": 300,
+            "status": "failed"
+          },
+          {
+            "device": "dev-3",
+            "seq": 7,
+            "ts": 100,
+            "status": "ok"
+          }
+        ]
+      },
+      "classifier": "nondeterminism",
+      "truth": "regression"
+    },
+    {
+      "seed": 1337,
+      "req": {
+        "op": "sync_batch",
+        "events": [
+          {
+            "device": "dev-0",
+            "seq": 6,
+            "ts": 300,
+            "status": "failed"
+          },
+          {
+            "device": "dev-1",
+            "seq": 5,
+            "ts": 200,
+            "status": "failed"
+          },
+          {
+            "device": "dev-3",
+            "seq": 4,
+            "ts": 100,
+            "status": "failed"
+          },
+          {
+            "device": "dev-2",
+            "seq": 5,
+            "ts": 100,
+            "status": "ok"
+          }
+        ]
+      },
+      "classifier": "nondeterminism",
+      "truth": "regression"
+    },
+    {
+      "seed": 1337,
+      "req": {
+        "op": "sync_batch",
+        "events": [
+          {
+            "device": "dev-1",
+            "seq": 8,
+            "ts": 300,
+            "status": "failed"
+          },
+          {
+            "device": "dev-0",
+            "seq": 2,
+            "ts": 100,
+            "status": "ok"
+          },
+          {
+            "device": "dev-3",
+            "seq": 1,
+            "ts": 300,
+            "status": "failed"
+          },
+          {
+            "device": "dev-2",
+            "seq": 4,
+            "ts": 200,
+            "status": "ok"
+          }
+        ]
+      },
+      "classifier": "nondeterminism",
+      "truth": "regression"
+    },
+    {
+      "seed": 1337,
+      "req": {
+        "op": "sync_batch",
+        "events": [
+          {
+            "device": "dev-0",
+            "seq": 4,
+            "ts": 300,
+            "status": "ok"
+          },
+          {
+            "device": "dev-1",
+            "seq": 6,
+            "ts": 100,
+            "status": "failed"
+          },
+          {
+            "device": "dev-2",
+            "seq": 4,
+            "ts": 200,
+            "status": "ok"
+          },
+          {
+            "device": "dev-3",
+            "seq": 5,
+            "ts": 300,
+            "status": "ok"
+          }
+        ]
+      },
+      "classifier": "nondeterminism",
+      "truth": "regression"
+    },
+    {
+      "seed": 1337,
+      "req": {
+        "op": "sync_batch",
+        "events": [
+          {
+            "device": "dev-0",
+            "seq": 6,
+            "ts": 300,
+            "status": "failed"
+          },
+          {
+            "device": "dev-3",
+            "seq": 3,
+            "ts": 200,
+            "status": "ok"
+          },
+          {
+            "device": "dev-2",
+            "seq": 5,
+            "ts": 200,
+            "status": "ok"
+          },
+          {
+            "device": "dev-1",
+            "seq": 1,
+            "ts": 100,
+            "status": "ok"
+          }
+        ]
+      },
+      "classifier": "nondeterminism",
+      "truth": "regression"
+    },
+    {
+      "seed": 1337,
+      "req": {
+        "op": "sync_batch",
+        "events": [
+          {
+            "device": "dev-2",
+            "seq": 9,
+            "ts": 200,
+            "status": "failed"
+          },
+          {
+            "device": "dev-1",
+            "seq": 3,
+            "ts": 100,
+            "status": "failed"
+          },
+          {
+            "device": "dev-3",
+            "seq": 5,
+            "ts": 300,
+            "status": "failed"
+          },
+          {
+            "device": "dev-0",
+            "seq": 9,
+            "ts": 300,
+            "status": "ok"
+          }
+        ]
+      },
+      "classifier": "nondeterminism",
+      "truth": "regression"
+    },
+    {
+      "seed": 1337,
+      "req": {
+        "op": "sync_batch",
+        "events": [
+          {
+            "device": "dev-1",
+            "seq": 7,
+            "ts": 200,
+            "status": "ok"
+          },
+          {
+            "device": "dev-3",
+            "seq": 4,
+            "ts": 100,
+            "status": "ok"
+          },
+          {
+            "device": "dev-2",
+            "seq": 5,
+            "ts": 100,
+            "status": "ok"
+          },
+          {
+            "device": "dev-0",
+            "seq": 7,
+            "ts": 300,
+            "status": "failed"
+          }
+        ]
+      },
+      "classifier": "nondeterminism",
+      "truth": "regression"
+    },
+    {
+      "seed": 1337,
+      "req": {
+        "op": "sync_batch",
+        "events": [
+          {
+            "device": "dev-1",
+            "seq": 2,
+            "ts": 100,
+            "status": "ok"
+          },
+          {
+            "device": "dev-2",
+            "seq": 7,
+            "ts": 200,
+            "status": "failed"
+          },
+          {
+            "device": "dev-3",
+            "seq": 4,
+            "ts": 300,
+            "status": "failed"
+          },
+          {
+            "device": "dev-0",
+            "seq": 5,
+            "ts": 300,
+            "status": "failed"
+          }
+        ]
+      },
+      "classifier": "nondeterminism",
+      "truth": "regression"
+    },
+    {
+      "seed": 1337,
+      "req": {
+        "op": "sync_batch",
+        "events": [
+          {
+            "device": "dev-0",
+            "seq": 1,
+            "ts": 200,
+            "status": "failed"
+          },
+          {
+            "device": "dev-1",
+            "seq": 1,
+            "ts": 100,
+            "status": "failed"
+          },
+          {
+            "device": "dev-3",
+            "seq": 2,
+            "ts": 300,
+            "status": "ok"
+          },
+          {
+            "device": "dev-2",
+            "seq": 6,
+            "ts": 300,
+            "status": "ok"
+          }
+        ]
+      },
+      "classifier": "nondeterminism",
+      "truth": "regression"
+    },
+    {
+      "seed": 1337,
+      "req": {
+        "op": "sync_batch",
+        "events": [
+          {
+            "device": "dev-3",
+            "seq": 4,
+            "ts": 200,
+            "status": "failed"
+          },
+          {
+            "device": "dev-1",
+            "seq": 3,
+            "ts": 200,
+            "status": "failed"
+          },
+          {
+            "device": "dev-2",
+            "seq": 3,
+            "ts": 300,
+            "status": "ok"
+          },
+          {
+            "device": "dev-0",
+            "seq": 9,
+            "ts": 100,
+            "status": "ok"
+          }
+        ]
+      },
+      "classifier": "nondeterminism",
+      "truth": "regression"
+    },
+    {
+      "seed": 1337,
+      "req": {
+        "op": "sync_batch",
+        "events": [
+          {
+            "device": "dev-2",
+            "seq": 1,
+            "ts": 300,
+            "status": "ok"
+          },
+          {
+            "device": "dev-1",
+            "seq": 5,
+            "ts": 200,
+            "status": "ok"
+          },
+          {
+            "device": "dev-0",
+            "seq": 6,
+            "ts": 100,
+            "status": "ok"
+          },
+          {
+            "device": "dev-3",
+            "seq": 5,
+            "ts": 100,
+            "status": "ok"
+          }
+        ]
+      },
+      "classifier": "nondeterminism",
+      "truth": "regression"
+    },
+    {
+      "seed": 1337,
+      "req": {
+        "op": "sync_batch",
+        "events": [
+          {
+            "device": "dev-0",
+            "seq": 8,
+            "ts": 200,
+            "status": "ok"
+          },
+          {
+            "device": "dev-1",
+            "seq": 8,
+            "ts": 300,
+            "status": "ok"
+          },
+          {
+            "device": "dev-2",
+            "seq": 5,
+            "ts": 100,
+            "status": "ok"
+          },
+          {
+            "device": "dev-3",
+            "seq": 6,
+            "ts": 100,
+            "status": "failed"
+          }
+        ]
+      },
+      "classifier": "nondeterminism",
+      "truth": "regression"
+    },
+    {
+      "seed": 1337,
+      "req": {
+        "op": "sync_batch",
+        "events": [
+          {
+            "device": "dev-0",
+            "seq": 1,
+            "ts": 200,
+            "status": "ok"
+          },
+          {
+            "device": "dev-1",
+            "seq": 9,
+            "ts": 100,
+            "status": "failed"
+          },
+          {
+            "device": "dev-3",
+            "seq": 4,
+            "ts": 300,
+            "status": "ok"
+          },
+          {
+            "device": "dev-2",
+            "seq": 6,
+            "ts": 300,
+            "status": "ok"
+          }
+        ]
+      },
+      "classifier": "nondeterminism",
+      "truth": "regression"
+    },
+    {
+      "seed": 1337,
+      "req": {
+        "op": "sync_batch",
+        "events": [
+          {
+            "device": "dev-2",
+            "seq": 1,
+            "ts": 100,
+            "status": "failed"
+          },
+          {
+            "device": "dev-1",
+            "seq": 6,
+            "ts": 300,
+            "status": "ok"
+          },
+          {
+            "device": "dev-3",
+            "seq": 2,
+            "ts": 200,
+            "status": "ok"
+          },
+          {
+            "device": "dev-0",
+            "seq": 4,
+            "ts": 200,
+            "status": "ok"
+          }
+        ]
+      },
+      "classifier": "nondeterminism",
+      "truth": "regression"
+    },
+    {
+      "seed": 1337,
+      "req": {
+        "op": "sync_batch",
+        "events": [
+          {
+            "device": "dev-0",
+            "seq": 7,
+            "ts": 300,
+            "status": "ok"
+          },
+          {
+            "device": "dev-2",
+            "seq": 8,
+            "ts": 100,
+            "status": "failed"
+          },
+          {
+            "device": "dev-1",
+            "seq": 2,
+            "ts": 200,
+            "status": "ok"
+          },
+          {
+            "device": "dev-3",
+            "seq": 4,
+            "ts": 100,
+            "status": "ok"
+          }
+        ]
+      },
+      "classifier": "nondeterminism",
+      "truth": "regression"
+    },
+    {
+      "seed": 1337,
+      "req": {
+        "op": "sync_batch",
+        "events": [
+          {
+            "device": "dev-0",
+            "seq": 4,
+            "ts": 100,
+            "status": "failed"
+          },
+          {
+            "device": "dev-3",
+            "seq": 7,
+            "ts": 300,
+            "status": "ok"
+          },
+          {
+            "device": "dev-2",
+            "seq": 2,
+            "ts": 300,
+            "status": "ok"
+          },
+          {
+            "device": "dev-1",
+            "seq": 1,
+            "ts": 200,
+            "status": "failed"
+          }
+        ]
+      },
+      "classifier": "nondeterminism",
+      "truth": "regression"
+    },
+    {
+      "seed": 1337,
+      "req": {
+        "op": "sync_batch",
+        "events": [
+          {
+            "device": "dev-3",
+            "seq": 4,
+            "ts": 100,
+            "status": "ok"
+          },
+          {
+            "device": "dev-1",
+            "seq": 6,
+            "ts": 300,
+            "status": "ok"
+          },
+          {
+            "device": "dev-2",
+            "seq": 2,
+            "ts": 100,
+            "status": "failed"
+          },
+          {
+            "device": "dev-0",
+            "seq": 6,
+            "ts": 200,
+            "status": "ok"
+          }
+        ]
+      },
+      "classifier": "nondeterminism",
+      "truth": "regression"
+    },
+    {
+      "seed": 1337,
+      "req": {
+        "op": "sync_batch",
+        "events": [
+          {
+            "device": "dev-1",
+            "seq": 5,
+            "ts": 300,
+            "status": "ok"
+          },
+          {
+            "device": "dev-0",
+            "seq": 2,
+            "ts": 200,
+            "status": "ok"
+          },
+          {
+            "device": "dev-3",
+            "seq": 8,
+            "ts": 100,
+            "status": "ok"
+          },
+          {
+            "device": "dev-2",
+            "seq": 9,
+            "ts": 100,
+            "status": "failed"
+          }
+        ]
+      },
+      "classifier": "nondeterminism",
+      "truth": "regression"
+    },
+    {
+      "seed": 1337,
+      "req": {
+        "op": "sync_batch",
+        "events": [
+          {
+            "device": "dev-0",
+            "seq": 8,
+            "ts": 100,
+            "status": "ok"
+          },
+          {
+            "device": "dev-3",
+            "seq": 6,
+            "ts": 100,
+            "status": "ok"
+          },
+          {
+            "device": "dev-2",
+            "seq": 2,
+            "ts": 300,
+            "status": "ok"
+          },
+          {
+            "device": "dev-1",
+            "seq": 4,
+            "ts": 200,
+            "status": "ok"
+          }
+        ]
+      },
+      "classifier": "nondeterminism",
+      "truth": "regression"
+    }
+  ],
+  "limits": [
+    "synthetic legacy service modelled in Python; no real WCF execution",
+    "seeded faults, not naturally occurring migration bugs",
+    "edge-heavy generated cases, not production traffic",
+    "classifier and ground truth share intended-change normalisation"
+  ]
+}

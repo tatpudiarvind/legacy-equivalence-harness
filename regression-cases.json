@@ -1,0 +1,954 @@
+[
+  {
+    "seed": 42,
+    "req": {
+      "op": "sync_batch",
+      "events": [
+        {
+          "device": "dev-2",
+          "seq": 9,
+          "ts": 100,
+          "status": "ok"
+        },
+        {
+          "device": "dev-0",
+          "seq": 2,
+          "ts": 200,
+          "status": "ok"
+        },
+        {
+          "device": "dev-1",
+          "seq": 7,
+          "ts": 300,
+          "status": "failed"
+        },
+        {
+          "device": "dev-3",
+          "seq": 2,
+          "ts": 300,
+          "status": "ok"
+        }
+      ]
+    },
+    "classifier": "nondeterminism",
+    "truth": "regression"
+  },
+  {
+    "seed": 42,
+    "req": {
+      "op": "sync_batch",
+      "events": [
+        {
+          "device": "dev-2",
+          "seq": 1,
+          "ts": 200,
+          "status": "ok"
+        },
+        {
+          "device": "dev-0",
+          "seq": 6,
+          "ts": 300,
+          "status": "ok"
+        },
+        {
+          "device": "dev-1",
+          "seq": 6,
+          "ts": 100,
+          "status": "ok"
+        },
+        {
+          "device": "dev-3",
+          "seq": 8,
+          "ts": 200,
+          "status": "ok"
+        }
+      ]
+    },
+    "classifier": "nondeterminism",
+    "truth": "regression"
+  },
+  {
+    "seed": 42,
+    "req": {
+      "op": "sync_batch",
+      "events": [
+        {
+          "device": "dev-0",
+          "seq": 2,
+          "ts": 300,
+          "status": "failed"
+        },
+        {
+          "device": "dev-1",
+          "seq": 1,
+          "ts": 100,
+          "status": "failed"
+        },
+        {
+          "device": "dev-3",
+          "seq": 1,
+          "ts": 200,
+          "status": "ok"
+        },
+        {
+          "device": "dev-2",
+          "seq": 3,
+          "ts": 200,
+          "status": "failed"
+        }
+      ]
+    },
+    "classifier": "nondeterminism",
+    "truth": "regression"
+  },
+  {
+    "seed": 42,
+    "req": {
+      "op": "sync_batch",
+      "events": [
+        {
+          "device": "dev-2",
+          "seq": 9,
+          "ts": 200,
+          "status": "ok"
+        },
+        {
+          "device": "dev-3",
+          "seq": 1,
+          "ts": 100,
+          "status": "ok"
+        },
+        {
+          "device": "dev-0",
+          "seq": 4,
+          "ts": 100,
+          "status": "ok"
+        },
+        {
+          "device": "dev-1",
+          "seq": 1,
+          "ts": 300,
+          "status": "failed"
+        }
+      ]
+    },
+    "classifier": "nondeterminism",
+    "truth": "regression"
+  },
+  {
+    "seed": 42,
+    "req": {
+      "op": "sync_batch",
+      "events": [
+        {
+          "device": "dev-0",
+          "seq": 9,
+          "ts": 100,
+          "status": "ok"
+        },
+        {
+          "device": "dev-3",
+          "seq": 2,
+          "ts": 100,
+          "status": "failed"
+        },
+        {
+          "device": "dev-1",
+          "seq": 5,
+          "ts": 300,
+          "status": "ok"
+        },
+        {
+          "device": "dev-2",
+          "seq": 6,
+          "ts": 200,
+          "status": "ok"
+        }
+      ]
+    },
+    "classifier": "nondeterminism",
+    "truth": "regression"
+  },
+  {
+    "seed": 42,
+    "req": {
+      "op": "sync_batch",
+      "events": [
+        {
+          "device": "dev-0",
+          "seq": 4,
+          "ts": 200,
+          "status": "ok"
+        },
+        {
+          "device": "dev-2",
+          "seq": 5,
+          "ts": 100,
+          "status": "ok"
+        },
+        {
+          "device": "dev-3",
+          "seq": 2,
+          "ts": 100,
+          "status": "ok"
+        },
+        {
+          "device": "dev-1",
+          "seq": 3,
+          "ts": 300,
+          "status": "ok"
+        }
+      ]
+    },
+    "classifier": "nondeterminism",
+    "truth": "regression"
+  },
+  {
+    "seed": 42,
+    "req": {
+      "op": "sync_batch",
+      "events": [
+        {
+          "device": "dev-1",
+          "seq": 7,
+          "ts": 300,
+          "status": "ok"
+        },
+        {
+          "device": "dev-2",
+          "seq": 2,
+          "ts": 200,
+          "status": "ok"
+        },
+        {
+          "device": "dev-0",
+          "seq": 3,
+          "ts": 100,
+          "status": "ok"
+        },
+        {
+          "device": "dev-3",
+          "seq": 5,
+          "ts": 100,
+          "status": "ok"
+        }
+      ]
+    },
+    "classifier": "nondeterminism",
+    "truth": "regression"
+  },
+  {
+    "seed": 42,
+    "req": {
+      "op": "sync_batch",
+      "events": [
+        {
+          "device": "dev-2",
+          "seq": 1,
+          "ts": 200,
+          "status": "ok"
+        },
+        {
+          "device": "dev-3",
+          "seq": 4,
+          "ts": 300,
+          "status": "ok"
+        },
+        {
+          "device": "dev-1",
+          "seq": 7,
+          "ts": 100,
+          "status": "ok"
+        },
+        {
+          "device": "dev-0",
+          "seq": 1,
+          "ts": 300,
+          "status": "ok"
+        }
+      ]
+    },
+    "classifier": "nondeterminism",
+    "truth": "regression"
+  },
+  {
+    "seed": 42,
+    "req": {
+      "op": "sync_batch",
+      "events": [
+        {
+          "device": "dev-2",
+          "seq": 7,
+          "ts": 300,
+          "status": "ok"
+        },
+        {
+          "device": "dev-1",
+          "seq": 8,
+          "ts": 200,
+          "status": "failed"
+        },
+        {
+          "device": "dev-0",
+          "seq": 4,
+          "ts": 100,
+          "status": "ok"
+        },
+        {
+          "device": "dev-3",
+          "seq": 6,
+          "ts": 100,
+          "status": "ok"
+        }
+      ]
+    },
+    "classifier": "nondeterminism",
+    "truth": "regression"
+  },
+  {
+    "seed": 42,
+    "req": {
+      "op": "sync_batch",
+      "events": [
+        {
+          "device": "dev-1",
+          "seq": 7,
+          "ts": 100,
+          "status": "ok"
+        },
+        {
+          "device": "dev-2",
+          "seq": 6,
+          "ts": 200,
+          "status": "failed"
+        },
+        {
+          "device": "dev-0",
+          "seq": 9,
+          "ts": 300,
+          "status": "failed"
+        },
+        {
+          "device": "dev-3",
+          "seq": 7,
+          "ts": 100,
+          "status": "ok"
+        }
+      ]
+    },
+    "classifier": "nondeterminism",
+    "truth": "regression"
+  },
+  {
+    "seed": 1337,
+    "req": {
+      "op": "sync_batch",
+      "events": [
+        {
+          "device": "dev-0",
+          "seq": 6,
+          "ts": 300,
+          "status": "failed"
+        },
+        {
+          "device": "dev-1",
+          "seq": 5,
+          "ts": 200,
+          "status": "failed"
+        },
+        {
+          "device": "dev-3",
+          "seq": 4,
+          "ts": 100,
+          "status": "failed"
+        },
+        {
+          "device": "dev-2",
+          "seq": 5,
+          "ts": 100,
+          "status": "ok"
+        }
+      ]
+    },
+    "classifier": "nondeterminism",
+    "truth": "regression"
+  },
+  {
+    "seed": 1337,
+    "req": {
+      "op": "sync_batch",
+      "events": [
+        {
+          "device": "dev-1",
+          "seq": 8,
+          "ts": 300,
+          "status": "failed"
+        },
+        {
+          "device": "dev-0",
+          "seq": 2,
+          "ts": 100,
+          "status": "ok"
+        },
+        {
+          "device": "dev-3",
+          "seq": 1,
+          "ts": 300,
+          "status": "failed"
+        },
+        {
+          "device": "dev-2",
+          "seq": 4,
+          "ts": 200,
+          "status": "ok"
+        }
+      ]
+    },
+    "classifier": "nondeterminism",
+    "truth": "regression"
+  },
+  {
+    "seed": 1337,
+    "req": {
+      "op": "sync_batch",
+      "events": [
+        {
+          "device": "dev-0",
+          "seq": 4,
+          "ts": 300,
+          "status": "ok"
+        },
+        {
+          "device": "dev-1",
+          "seq": 6,
+          "ts": 100,
+          "status": "failed"
+        },
+        {
+          "device": "dev-2",
+          "seq": 4,
+          "ts": 200,
+          "status": "ok"
+        },
+        {
+          "device": "dev-3",
+          "seq": 5,
+          "ts": 300,
+          "status": "ok"
+        }
+      ]
+    },
+    "classifier": "nondeterminism",
+    "truth": "regression"
+  },
+  {
+    "seed": 1337,
+    "req": {
+      "op": "sync_batch",
+      "events": [
+        {
+          "device": "dev-0",
+          "seq": 6,
+          "ts": 300,
+          "status": "failed"
+        },
+        {
+          "device": "dev-3",
+          "seq": 3,
+          "ts": 200,
+          "status": "ok"
+        },
+        {
+          "device": "dev-2",
+          "seq": 5,
+          "ts": 200,
+          "status": "ok"
+        },
+        {
+          "device": "dev-1",
+          "seq": 1,
+          "ts": 100,
+          "status": "ok"
+        }
+      ]
+    },
+    "classifier": "nondeterminism",
+    "truth": "regression"
+  },
+  {
+    "seed": 1337,
+    "req": {
+      "op": "sync_batch",
+      "events": [
+        {
+          "device": "dev-2",
+          "seq": 9,
+          "ts": 200,
+          "status": "failed"
+        },
+        {
+          "device": "dev-1",
+          "seq": 3,
+          "ts": 100,
+          "status": "failed"
+        },
+        {
+          "device": "dev-3",
+          "seq": 5,
+          "ts": 300,
+          "status": "failed"
+        },
+        {
+          "device": "dev-0",
+          "seq": 9,
+          "ts": 300,
+          "status": "ok"
+        }
+      ]
+    },
+    "classifier": "nondeterminism",
+    "truth": "regression"
+  },
+  {
+    "seed": 1337,
+    "req": {
+      "op": "sync_batch",
+      "events": [
+        {
+          "device": "dev-1",
+          "seq": 7,
+          "ts": 200,
+          "status": "ok"
+        },
+        {
+          "device": "dev-3",
+          "seq": 4,
+          "ts": 100,
+          "status": "ok"
+        },
+        {
+          "device": "dev-2",
+          "seq": 5,
+          "ts": 100,
+          "status": "ok"
+        },
+        {
+          "device": "dev-0",
+          "seq": 7,
+          "ts": 300,
+          "status": "failed"
+        }
+      ]
+    },
+    "classifier": "nondeterminism",
+    "truth": "regression"
+  },
+  {
+    "seed": 1337,
+    "req": {
+      "op": "sync_batch",
+      "events": [
+        {
+          "device": "dev-1",
+          "seq": 2,
+          "ts": 100,
+          "status": "ok"
+        },
+        {
+          "device": "dev-2",
+          "seq": 7,
+          "ts": 200,
+          "status": "failed"
+        },
+        {
+          "device": "dev-3",
+          "seq": 4,
+          "ts": 300,
+          "status": "failed"
+        },
+        {
+          "device": "dev-0",
+          "seq": 5,
+          "ts": 300,
+          "status": "failed"
+        }
+      ]
+    },
+    "classifier": "nondeterminism",
+    "truth": "regression"
+  },
+  {
+    "seed": 1337,
+    "req": {
+      "op": "sync_batch",
+      "events": [
+        {
+          "device": "dev-0",
+          "seq": 1,
+          "ts": 200,
+          "status": "failed"
+        },
+        {
+          "device": "dev-1",
+          "seq": 1,
+          "ts": 100,
+          "status": "failed"
+        },
+        {
+          "device": "dev-3",
+          "seq": 2,
+          "ts": 300,
+          "status": "ok"
+        },
+        {
+          "device": "dev-2",
+          "seq": 6,
+          "ts": 300,
+          "status": "ok"
+        }
+      ]
+    },
+    "classifier": "nondeterminism",
+    "truth": "regression"
+  },
+  {
+    "seed": 1337,
+    "req": {
+      "op": "sync_batch",
+      "events": [
+        {
+          "device": "dev-3",
+          "seq": 4,
+          "ts": 200,
+          "status": "failed"
+        },
+        {
+          "device": "dev-1",
+          "seq": 3,
+          "ts": 200,
+          "status": "failed"
+        },
+        {
+          "device": "dev-2",
+          "seq": 3,
+          "ts": 300,
+          "status": "ok"
+        },
+        {
+          "device": "dev-0",
+          "seq": 9,
+          "ts": 100,
+          "status": "ok"
+        }
+      ]
+    },
+    "classifier": "nondeterminism",
+    "truth": "regression"
+  },
+  {
+    "seed": 1337,
+    "req": {
+      "op": "sync_batch",
+      "events": [
+        {
+          "device": "dev-2",
+          "seq": 1,
+          "ts": 300,
+          "status": "ok"
+        },
+        {
+          "device": "dev-1",
+          "seq": 5,
+          "ts": 200,
+          "status": "ok"
+        },
+        {
+          "device": "dev-0",
+          "seq": 6,
+          "ts": 100,
+          "status": "ok"
+        },
+        {
+          "device": "dev-3",
+          "seq": 5,
+          "ts": 100,
+          "status": "ok"
+        }
+      ]
+    },
+    "classifier": "nondeterminism",
+    "truth": "regression"
+  },
+  {
+    "seed": 1337,
+    "req": {
+      "op": "sync_batch",
+      "events": [
+        {
+          "device": "dev-0",
+          "seq": 8,
+          "ts": 200,
+          "status": "ok"
+        },
+        {
+          "device": "dev-1",
+          "seq": 8,
+          "ts": 300,
+          "status": "ok"
+        },
+        {
+          "device": "dev-2",
+          "seq": 5,
+          "ts": 100,
+          "status": "ok"
+        },
+        {
+          "device": "dev-3",
+          "seq": 6,
+          "ts": 100,
+          "status": "failed"
+        }
+      ]
+    },
+    "classifier": "nondeterminism",
+    "truth": "regression"
+  },
+  {
+    "seed": 1337,
+    "req": {
+      "op": "sync_batch",
+      "events": [
+        {
+          "device": "dev-0",
+          "seq": 1,
+          "ts": 200,
+          "status": "ok"
+        },
+        {
+          "device": "dev-1",
+          "seq": 9,
+          "ts": 100,
+          "status": "failed"
+        },
+        {
+          "device": "dev-3",
+          "seq": 4,
+          "ts": 300,
+          "status": "ok"
+        },
+        {
+          "device": "dev-2",
+          "seq": 6,
+          "ts": 300,
+          "status": "ok"
+        }
+      ]
+    },
+    "classifier": "nondeterminism",
+    "truth": "regression"
+  },
+  {
+    "seed": 1337,
+    "req": {
+      "op": "sync_batch",
+      "events": [
+        {
+          "device": "dev-2",
+          "seq": 1,
+          "ts": 100,
+          "status": "failed"
+        },
+        {
+          "device": "dev-1",
+          "seq": 6,
+          "ts": 300,
+          "status": "ok"
+        },
+        {
+          "device": "dev-3",
+          "seq": 2,
+          "ts": 200,
+          "status": "ok"
+        },
+        {
+          "device": "dev-0",
+          "seq": 4,
+          "ts": 200,
+          "status": "ok"
+        }
+      ]
+    },
+    "classifier": "nondeterminism",
+    "truth": "regression"
+  },
+  {
+    "seed": 1337,
+    "req": {
+      "op": "sync_batch",
+      "events": [
+        {
+          "device": "dev-0",
+          "seq": 7,
+          "ts": 300,
+          "status": "ok"
+        },
+        {
+          "device": "dev-2",
+          "seq": 8,
+          "ts": 100,
+          "status": "failed"
+        },
+        {
+          "device": "dev-1",
+          "seq": 2,
+          "ts": 200,
+          "status": "ok"
+        },
+        {
+          "device": "dev-3",
+          "seq": 4,
+          "ts": 100,
+          "status": "ok"
+        }
+      ]
+    },
+    "classifier": "nondeterminism",
+    "truth": "regression"
+  },
+  {
+    "seed": 1337,
+    "req": {
+      "op": "sync_batch",
+      "events": [
+        {
+          "device": "dev-0",
+          "seq": 4,
+          "ts": 100,
+          "status": "failed"
+        },
+        {
+          "device": "dev-3",
+          "seq": 7,
+          "ts": 300,
+          "status": "ok"
+        },
+        {
+          "device": "dev-2",
+          "seq": 2,
+          "ts": 300,
+          "status": "ok"
+        },
+        {
+          "device": "dev-1",
+          "seq": 1,
+          "ts": 200,
+          "status": "failed"
+        }
+      ]
+    },
+    "classifier": "nondeterminism",
+    "truth": "regression"
+  },
+  {
+    "seed": 1337,
+    "req": {
+      "op": "sync_batch",
+      "events": [
+        {
+          "device": "dev-3",
+          "seq": 4,
+          "ts": 100,
+          "status": "ok"
+        },
+        {
+          "device": "dev-1",
+          "seq": 6,
+          "ts": 300,
+          "status": "ok"
+        },
+        {
+          "device": "dev-2",
+          "seq": 2,
+          "ts": 100,
+          "status": "failed"
+        },
+        {
+          "device": "dev-0",
+          "seq": 6,
+          "ts": 200,
+          "status": "ok"
+        }
+      ]
+    },
+    "classifier": "nondeterminism",
+    "truth": "regression"
+  },
+  {
+    "seed": 1337,
+    "req": {
+      "op": "sync_batch",
+      "events": [
+        {
+          "device": "dev-1",
+          "seq": 5,
+          "ts": 300,
+          "status": "ok"
+        },
+        {
+          "device": "dev-0",
+          "seq": 2,
+          "ts": 200,
+          "status": "ok"
+        },
+        {
+          "device": "dev-3",
+          "seq": 8,
+          "ts": 100,
+          "status": "ok"
+        },
+        {
+          "device": "dev-2",
+          "seq": 9,
+          "ts": 100,
+          "status": "failed"
+        }
+      ]
+    },
+    "classifier": "nondeterminism",
+    "truth": "regression"
+  },
+  {
+    "seed": 1337,
+    "req": {
+      "op": "sync_batch",
+      "events": [
+        {
+          "device": "dev-0",
+          "seq": 8,
+          "ts": 100,
+          "status": "ok"
+        },
+        {
+          "device": "dev-3",
+          "seq": 6,
+          "ts": 100,
+          "status": "ok"
+        },
+        {
+          "device": "dev-2",
+          "seq": 2,
+          "ts": 300,
+          "status": "ok"
+        },
+        {
+          "device": "dev-1",
+          "seq": 4,
+          "ts": 200,
+          "status": "ok"
+        }
+      ]
+    },
+    "classifier": "nondeterminism",
+    "truth": "regression"
+  }
+]
